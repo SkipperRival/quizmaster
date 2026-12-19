@@ -17,3 +17,14 @@ Dieses Repository ist das Semesterprojekt in Konfigurationsmanagement. Es dient 
 ## Weiterentwickeln
 
 Die offenen Aufgaben stehen in [ISSUES.md](ISSUES.md).
+
+
+## Starten in IntelliJ
+
+1. IntelliJ IDEA öffnen und *File → Open* wählen.
+2. Den Ordner `quizmaster` auswählen und *Select Folder* klicken.
+3. Bei der Frage "Trust Project?" auf *Trust Project* klicken.
+4. Warten, bis Gradle fertig synchronisiert hat (Fortschrittsbalken unten rechts).
+5. `src/main/java/Main.java` öffnen.
+6. Auf den grünen Play-Pfeil neben `main` klicken und *Run 'Main'* wählen.
+7. Das Quiz läuft unten im Run-Fenster. Antworten werden als Zahl eingegeben.
