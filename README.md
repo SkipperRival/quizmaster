@@ -17,3 +17,8 @@ Dieses Repository ist das Semesterprojekt in Konfigurationsmanagement. Es dient 
 ## Weiterentwickeln
 
 Die offenen Aufgaben stehen in [ISSUES.md](ISSUES.md).
+
+## Über dieses Projekt
+
+Erstellt im Rahmen der Lehrveranstaltung Konfigurationsmanagement
+an der FH im Wintersemester 2026. Bearbeitet von SkipperRival.
